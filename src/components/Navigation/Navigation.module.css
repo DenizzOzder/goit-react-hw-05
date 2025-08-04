@@ -1,0 +1,19 @@
+/* src/components/Navigation/Navigation.module.css */
+
+.nav {
+  display: flex;
+  gap: 20px;
+  background-color: #161b22;
+  padding: 10px 20px;
+  margin-bottom: 20px;
+  border-radius: 8px;
+}
+
+.nav a {
+  color: #c9d1d9;
+  font-weight: bold;
+}
+
+.nav a.active {
+  color: #58a6ff;
+}

@@ -1,0 +1,27 @@
+.list {
+  list-style: none;
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(180px, 1fr));
+  gap: 20px;
+  padding: 0;
+}
+
+.item {
+  background-color: #161b22;
+  padding: 10px;
+  border-radius: 8px;
+  text-align: center;
+  transition: transform 0.2s;
+  overflow: hidden;
+  display: flex;
+  justify-content: center;
+}
+
+.item:hover {
+  transform: translateY(-5px);
+}
+
+.item p {
+  margin-top: 10px;
+  font-size: 14px;
+}
